@@ -26,16 +26,15 @@ use_preset_vocabulary: true
 阿达希尔	a da xi er	999999
 阿德莱德	a de lai de	999999
 阿尔法	a er fa	999999
-阿尔弗雷德	a er fu lei de	999999
 阿芳	a fang	999999
 阿飞	a fei	999999
 阿福	a fu	999999
-阿夫迪亚	a fu di ya	999999
 阿富汗	a fu han	999999
 阿戈尔	a ge er	999999
 阿根廷	a gen ting	999999
 阿哈	a ha	999999
 阿花	a hua	999999
+阿贾克斯	a jia ke si	999999
 阿姐	a jie	999999
 阿金	a jin	999999
 阿卡	a ka	999999
@@ -43,6 +42,7 @@ use_preset_vocabulary: true
 阿克苏	a ke su	999999
 阿拉伯	a la bo	999999
 阿拉斯加	a la si jia	999999
+阿拉维斯	a la wei si	999999
 阿勒泰	a le tai	999999
 阿狸	a li	999999
 阿里	a li	999999
@@ -55,13 +55,13 @@ use_preset_vocabulary: true
 阿梅	a mei	999999
 阿嬷	a mo	999999
 阿莫林	a mo lin	999999
-阿木斑岩钼矿	a mu ban yan mu kuang	999999
-阿穆尔州	a mu er zhou	999999
 阿努比斯	a nu bi si	999999
 阿帕次	a pa ci	999999
 阿强	a qiang	999999
 阿萨拉	a sa la	999999
 阿森纳	a sen na	999999
+阿什拉夫哈基米	a shen la fu ha ji mi	999999
+阿斯莫代	a si mo dai	999999
 阿司匹林	a si pi lin	999999
 阿婷	a ting	999999
 阿瓦隆	a wa long	999999
@@ -76,7 +76,6 @@ use_preset_vocabulary: true
 埃弗顿	ai fu dun	999999
 爱国	ai guo	999999
 爱国者	ai guo zhe	999999
-爱国者导弹	ai guo zhe dao dan	999999
 埃及	ai ji	999999
 爱家	ai jia	999999
 艾克	ai ke	999999
@@ -97,22 +96,20 @@ use_preset_vocabulary: true
 爱音	ai yin	999999
 艾因	ai yin	999999
 艾滋病	ai zi bing	999999
-艾滋病日活动	ai zi bing ri huo dong	999999
 安倍	an bei	999999
 暗沉	an chen	999999
 安德森	an de sen	999999
 安东	an dong	999999
 安东尼	an dong ni	999999
 安徽	an hui	999999
-安徽市场监管部门	an hui shi chang jian guan bu men	999999
-安徽市场监管局	an hui shi chang jian guan ju	999999
+安徽江淮汽车集团	an hui jiang huai qi che ji tuan	999999
 安魂曲	an hun qu	999999
 安吉	an ji	999999
 案件	an jian	999999
 安姐	an jie	999999
 暗金	an jin	999999
 安康	an kang	999999
-安克创新	an ke chuang xin	999999
+安克充电宝	an ke chong dian bao	999999
 案例	an li	999999
 安娜	an na	999999
 安妮	an ni	999999
@@ -121,9 +118,7 @@ use_preset_vocabulary: true
 安乾镐	an qian gao	999999
 安庆	an qing	999999
 暗区突围	an qu tu wei	999999
-安全出行守护行动	an quan chu xing shou hu xing dong	999999
 鞍山	an shan	999999
-安顺市教育局	an shun shi jiao yu ju	999999
 安踏	an ta	999999
 安溪	an xi	999999
 暗星	an xing	999999
@@ -139,7 +134,6 @@ use_preset_vocabulary: true
 奥创	ao chuang	999999
 澳大利亚	ao da li ya	999999
 奥黛塔	ao dai ta	999999
-敖德萨	ao de sa	999999
 奥德赛	ao de sai	999999
 奥迪	ao di	999999
 奥地利	ao di li	999999
@@ -149,14 +143,11 @@ use_preset_vocabulary: true
 奥拉夫	ao la fu	999999
 奥利	ao li	999999
 奥林匹克	ao lin pi ke	999999
-奥马哈神谕者	ao ma ha shen yu zhe	999999
 澳门	ao men	999999
-澳门网球巡回赛	ao men wang qiu xun hui sai	999999
 敖瑞鹏	ao rui peng	999999
+奥沙利文	ao sha li wen	999999
 奥术	ao shu	999999
 奥斯卡	ao si ka	999999
-奥斯卡最佳男配奖	ao si ka zui jia nan pei jiang	999999
-奥斯卡最佳男配角	ao si ka zui jia nan pei jue	999999
 奥斯塔	ao si ta	999999
 奥特曼	ao te man	999999
 奥体	ao ti	999999
@@ -177,13 +168,7 @@ use_preset_vocabulary: true
 巴尔克拉	ba er ke la	999999
 巴菲	ba fei	999999
 巴菲特	ba fei te	999999
-巴菲特传	ba fei te chuan	999999
-巴菲特合伙人基金	ba fei te he huo ren ji jin	999999
-巴菲特家族	ba fei te jia zu	999999
-巴菲特语录	ba fei te yu lu	999999
-巴菲特长子	ba fei te zhang zi	999999
 巴哥	ba ge	999999
-把黑夜点燃	ba hei ye dian ran	999999
 巴基斯坦	ba ji si tan	999999
 巴克什	ba ke shen	999999
 巴克十	ba ke shi	999999
@@ -196,3 +181,1088 @@ use_preset_vocabulary: true
 巴拿马	ba na ma	999999
 八强	ba qiang	999999
 巴萨	ba sa	999999
+巴蜀	ba shu	999999
+芭提雅	ba ti ya	999999
+巴铁	ba tie	999999
+霸王	ba wang	999999
+霸王别姬	ba wang bie ji	999999
+霸王茶姬	ba wang cha ji	999999
+巴西	ba xi	999999
+巴西队	ba xi dui	999999
+八仙	ba xian	999999
+霸业	ba ye	999999
+八一飞行表演队	ba yi fei xing biao yan dui	999999
+八音	ba yin	999999
+八音窍	ba yin qiao	999999
+鲅鱼	ba yu	999999
+百包	bai bao	999999
+败笔	bai bi	999999
+白车	bai che	999999
+白城	bai cheng	999999
+白吃	bai chi	999999
+百度	bai du	999999
+白鹅潭	bai e tan	999999
+白宫	bai gong	999999
+白花	bai hua	999999
+百花	bai hua	999999
+百化分	bai hua fen	999999
+白敬亭	bai jing ting	999999
+白磊	bai lei	999999
+百里守约	bai li shou yue	999999
+白脸	bai lian	999999
+白露	bai lu	999999
+白鹿	bai lu	999999
+白梦妍	bai meng yan	999999
+白面具	bai mian ju	999999
+白拿	bai na	999999
+白飘仙	bai piao xian	999999
+拜仁	bai ren	999999
+百日谎言	bai ri huang yan	999999
+白沙	bai sha	999999
+白鲨	bai sha	999999
+白山	bai shan	999999
+百盛	bai sheng	999999
+百事	bai shi	999999
+百事可乐	bai shi ke le	999999
+柏太阳神	bai tai yang shen	999999
+白条	bai tiao	999999
+百贴布	bai tie bu	999999
+百万撤离	bai wan che li	999999
+白小白	bai xiao bai	999999
+白小纯	bai xiao chun	999999
+白血病	bai xue bing	999999
+白雪公主	bai xue gong zhu	999999
+百业战	bai ye zhan	999999
+白银	bai yin	999999
+白银之城	bai yin zhi cheng	999999
+白宇	bai yu	999999
+白玉兰	bai yu lan	999999
+柏源	bai yuan	999999
+白云区	bai yun qu	999999
+白泽	bai ze	999999
+百战	bai zhan	999999
+百战成诗	bai zhan cheng shi	999999
+败者	bai zhe	999999
+败者组	bai zhe zu	999999
+白昼	bai zhou	999999
+白字	bai zi	999999
+办案	ban an	999999
+版本前瞻	ban ben qian zhan	999999
+半场	ban chang	999999
+半导体	ban dao ti	999999
+半导体设备	ban dao ti she bei	999999
+办公	ban gong	999999
+办公室	ban gong shi	999999
+半画幅	ban hua fu	999999
+班会	ban hui	999999
+班会课	ban hui ke	999999
+班级	ban ji	999999
+颁奖	ban jiang	999999
+半决赛	ban jue sai	999999
+板块	ban kuai	999999
+板蓝根	ban lan gen	999999
+办理	ban li	999999
+半马	ban ma	999999
+半亩花田	ban mu hua tian	999999
+半期	ban qi	999999
+版权	ban quan	999999
+半设	ban she	999999
+半生	ban sheng	999999
+板书	ban shu	999999
+版图	ban tu	999999
+伴舞	ban wu	999999
+半血	ban xue	999999
+板牙	ban ya	999999
+板鸭	ban ya	999999
+扮演者	ban yan zhe	999999
+班子	ban zi	999999
+邦布	bang bu	999999
+帮抽	bang chou	999999
+绑关系	bang guan xi	999999
+榜首	bang shou	999999
+绑玉	bang yu	999999
+报案	bao an	999999
+爆爆爆	bao bao bao	999999
+宝贝们	bao bei men	999999
+报表	bao biao	999999
+宝船	bao chuan	999999
+保单	bao dan	999999
+爆单	bao dan	999999
+爆蛋	bao dan	999999
+包的包的	bao de bao de	999999
+暴跌	bao die	999999
+保定	bao ding	999999
+宝鼎	bao ding	999999
+爆发夜	bao fa ye	999999
+爆缸	bao gang	999999
+宝格丽	bao ge li	999999
+保护传承发展条例	bao hu chuan cheng fa zhan tiao li	999999
+宝鸡	bao ji	999999
+爆金币	bao jin bi	999999
+报考	bao kao	999999
+宝可梦	bao ke meng	999999
+爆拉	bao la	999999
+宝来	bao lai	999999
+宝蓝	bao lan	999999
+爆冷	bao leng	999999
+宝莲灯	bao lian deng	999999
+爆料	bao liao	999999
+宝马	bao ma	999999
+包面	bao mian	999999
+报名表	bao ming biao	999999
+报名费	bao ming fei	999999
+宝能	bao neng	999999
+保暖	bao nuan	999999
+豹女	bao nv	999999
+爆破	bao po	999999
+宝钱	bao qian	999999
+保人	bao ren	999999
+鲍师傅	bao shi fu	999999
+保时捷	bao shi jie	999999
+报税	bao shui	999999
+保送	bao song	999999
+爆条	bao tiao	999999
+包头	bao tou	999999
+暴徒	bao tu	999999
+保卫战	bao wei zhan	999999
+保险	bao xian	999999
+保险公司	bao xian gong si	999999
+保鲜盒	bao xian he	999999
+保险箱	bao xian xiang	999999
+暴雪	bao xue	999999
+保研	bao yan	999999
+暴雨	bao yu	999999
+包圆	bao yuan	999999
+宝藏房	bao zang fang	999999
+暴涨	bao zhang	999999
+宝珠	bao zhu	999999
+宝子们	bao zi men	999999
+备案	bei an	999999
+卑鄙	bei bi	999999
+北部湾	bei bu wan	999999
+悲惨世界	bei can shi jie	999999
+北川	bei chuan	999999
+北大	bei da	999999
+被盗	bei dao	999999
+贝蒂斯	bei di si	999999
+北斗	bei dou	999999
+倍儿	bei er	999999
+贝儿	bei er	999999
+北方稀土	bei fang xi tu	999999
+北风	bei feng	999999
+被告	bei gao	999999
+北国风光	bei guo feng guang	999999
+北海	bei hai	999999
+北海道	bei hai dao	999999
+北航	bei hang	999999
+北化	bei hua	999999
+北华	bei hua	999999
+北京	bei jing	999999
+北京城市副中心	bei jing cheng shi fu zhong xin	999999
+北京高院	bei jing gao yuan	999999
+北京两部门	bei jing liang bu men	999999
+北京女排	bei jing nv pai	999999
+北京人	bei jing ren	999999
+北京市	bei jing shi	999999
+北京时间	bei jing shi jian	999999
+北京市检察院	bei jing shi jian cha yuan	999999
+北京西城区法院	bei jing xi cheng qu fa yuan	999999
+北京银行	bei jing yin hang	999999
+北美	bei mei	999999
+北面	bei mian	999999
+北欧	bei ou	999999
+背屏	bei ping	999999
+北汽	bei qi	999999
+北上	bei shang	999999
+悲伤逆流成河	bei shang ni liu cheng he	999999
+背身	bei shen	999999
+背饰	bei shi	999999
+北师大	bei shi da	999999
+北宋	bei song	999999
+背头	bei tou	999999
+北纬	bei wei	999999
+北约	bei yue	999999
+北斋	bei zhai	999999
+北证	bei zheng	999999
+杯子	bei zi	999999
+奔驰	ben chi	999999
+本初	ben chu	999999
+本菲卡	ben fei ka	999999
+本科线	ben ke xian	999999
+奔跑吧	ben pao ba	999999
+奔腾	ben teng	999999
+本溪	ben xi	999999
+本源	ben yuan	999999
+本质	ben zhi	999999
+笨重	ben zhong	999999
+本周	ben zhou	999999
+本周五	ben zhou wu	999999
+蹦床	beng chuang	999999
+崩坏	beng huai	999999
+崩坏因缘精灵	beng huai yin yuan jing ling	999999
+崩铁	beng tie	999999
+币安	bi an	999999
+比比拉布	bi bi la bu	999999
+必抽	bi chou	999999
+比尔盖茨	bi er gai ci	999999
+庇护所	bi hu suo	999999
+壁画	bi hua	999999
+毕节	bi jie	999999
+逼空	bi kong	999999
+碧蓝幻想	bi lan huan xiang	999999
+碧乐城	bi le cheng	999999
+哔哩哔哩	bi li bi li	999999
+比利时	bi li shi	999999
+碧莲	bi lian	999999
+秘鲁	bi lu	999999
+碧螺春	bi luo chun	999999
+闭幕式	bi mu shi	999999
+避难所	bi nan suo	999999
+币圈	bi quan	999999
+比萨	bi sa	999999
+必胜	bi sheng	999999
+笔试	bi shi	999999
+碧水	bi shui	999999
+比特币	bi te bi	999999
+避险	bi xian	999999
+必选	bi xuan	999999
+比亚迪	bi ya di	999999
+毕业快乐	bi ye kuai le	999999
+比依股份	bi yi gu fen	999999
+比依集团	bi yi ji tuan	999999
+碧游村	bi you cun	999999
+币战	bi zhan	999999
+边伯贤	bian bo xian	999999
+边锋	bian feng	999999
+蝙蝠	bian fu	999999
+蝙蝠侠	bian fu xia	999999
+变更	bian geng	999999
+扁平足	bian ping zu	999999
+扁鹊	bian que	999999
+变天	bian tian	999999
+边线	bian xian	999999
+变形计	bian xing ji	999999
+编译	bian yi	999999
+边狱巴士	bian yu ba shi	999999
+编者按	bian zhe an	999999
+变种	bian zhong	999999
+标杆	biao gan	999999
+彪哥	biao ge	999999
+彪马	biao ma	999999
+标普	biao pu	999999
+标书	biao shu	999999
+表态	biao tai	999999
+表演赛	biao yan sai	999999
+标准版	biao zhun ban	999999
+别急	bie ji	999999
+别克	bie ke	999999
+别礼	bie li	999999
+彬哥	bin ge	999999
+斌哥	bin ge	999999
+宾利	bin li	999999
+殡仪馆	bin yi guan	999999
+滨州	bin zhou	999999
+冰雹	bing bao	999999
+冰岛	bing dao	999999
+冰点	bing dian	999999
+冰雕	bing diao	999999
+冰墩墩	bing dun dun	999999
+冰粉	bing fen	999999
+冰柜	bing gui	999999
+病患	bing huan	999999
+冰甲	bing jia	999999
+病假	bing jia	999999
+槟榔	bing lang	999999
+病例	bing li	999999
+病历	bing li	999999
+病理	bing li	999999
+兵马俑	bing ma yong	999999
+冰女	bing nv	999999
+病区	bing qu	999999
+冰神	bing shen	999999
+冰霜	bing shuang	999999
+冰糖葫芦	bing tang hu lu	999999
+冰箱贴	bing xiang tie	999999
+冰雪大世界	bing xue da shi jie	999999
+冰雪奇缘	bing xue qi yuan	999999
+冰之女皇	bing zhi nv huang	999999
+冰主	bing zhu	999999
+波比	bo bi	999999
+波波	bo bo	999999
+博德	bo de	999999
+剥夺	bo duo	999999
+伯恩茅斯	bo en mao si	999999
+博尔特	bo er te	999999
+波尔图	bo er tu	999999
+播放	bo fang	999999
+伯哥	bo ge	999999
+渤海	bo hai	999999
+薄肌	bo ji	999999
+铂金	bo jin	999999
+伯爵	bo jue	999999
+博君一肖	bo jun yi xiao	999999
+伯克希尔	bo ke xi er	999999
+波兰	bo lan	999999
+柏林	bo lin	999999
+博洛尼亚	bo luo ni ya	999999
+玻尿酸	bo niao suan	999999
+波奇	bo qi	999999
+波切蒂诺	bo qie di nuo	999999
+般若	bo re	999999
+博人	bo ren	999999
+波司登	bo si deng	999999
+波特	bo te	999999
+博文路	bo wen lu	999999
+伯贤	bo xian	999999
+伯牙	bo ya	999999
+伯牙绝弦	bo ya jue xian	999999
+波音	bo yin	999999
+博越	bo yue	999999
+亳州	bo zhou	999999
+补测	bu ce	999999
+布袋	bu dai	999999
+补刀	bu dao	999999
+布地奈德	bu di nai de	999999
+不动产	bu dong chan	999999
+不凡	bu fan	999999
+不规范	bu gui fan	999999
+捕获	bu huo	999999
+不及预期	bu ji yu qi	999999
+部件	bu jian	999999
+不可逾越	bu ke yu yue	999999
+不快乐	bu kuai le	999999
+布拉加	bu la jia	999999
+布莱顿	bu lai dun	999999
+不莱梅	bu lai mei	999999
+布朗	bu lang	999999
+布朗尼	bu lang ni	999999
+布蕾脆脆	bu lei cui cui	999999
+布蕾脆脆奶芙	bu lei cui cui nai fu	999999
+布灵	bu ling	999999
+布隆	bu long	999999
+布伦特	bu lun te	999999
+部落	bu luo	999999
+布洛芬	bu luo fen	999999
+部门	bu men	999999
+不妙	bu miao	999999
+不怕不怕	bu pa bu pa	999999
+不泡茶	bu pao cha	999999
+不起诉决定书	bu qi su jue ding shu	999999
+不屈	bu qu	999999
+不烧心	bu shao xin	999999
+补时	bu shi	999999
+部署	bu shu	999999
+补水	bu shui	999999
+不同步	bu tong bu	999999
+不完全燃烧	bu wan quan ran shao	999999
+不为人知的故事	bu wei ren zhi de gu shi	999999
+不想上学	bu xiang shang xue	999999
+步行	bu xing	999999
+步行者	bu xing zhe	999999
+不朽	bu xiu	999999
+布艺	bu yi	999999
+补邮	bu you	999999
+不渝	bu yu	999999
+部长	bu zhang	999999
+补作业	bu zuo ye	999999
+财报	cai bao	999999
+猜猜我是谁	cai cai wo shi shui	999999
+彩窗	cai chuang	999999
+彩蛋	cai dan	999999
+菜单	cai dan	999999
+菜刀	cai dao	999999
+裁度	cai duo	999999
+采访	cai fang	999999
+财富自由	cai fu zi you	999999
+蔡哥	cai ge	999999
+财哥	cai ge	999999
+彩虹	cai hong	999999
+财经	cai jing	999999
+蔡磊	cai lei	999999
+材料	cai liao	999999
+材料包	cai liao bao	999999
+裁判	cai pan	999999
+彩球	cai qiu	999999
+彩色的明天	cai se de ming tian	999999
+财神	cai shen	999999
+财神庙	cai shen miao	999999
+财神爷	cai shen ye	999999
+蔡司	cai si	999999
+踩踏	cai ta	999999
+蔡天凤	cai tian feng	999999
+踩头	cai tou	999999
+蔡文姬	cai wen ji	999999
+财务	cai wu	999999
+蔡徐坤	cai xu kun	999999
+蔡依林	cai yi lin	999999
+彩玉	cai yu	999999
+财源滚滚	cai yuan gun gun	999999
+彩云	cai yun	999999
+财政	cai zheng	999999
+惨案	can an	999999
+参保	can bao	999999
+参会	can hui	999999
+参赛	can sai	999999
+蚕蛹	can yong	999999
+沧澜	cang lan	999999
+苍龙	cang long	999999
+苍穹	cang qiong	999999
+苍山	cang shan	999999
+沧元图	cang yuan tu	999999
+沧州	cang zhou	999999
+曹操	cao cao	999999
+草稿箱	cao gao xiang	999999
+草根	cao gen	999999
+曹磊	cao lei	999999
+草莓奶冻	cao mei nai dong	999999
+草莓桶	cao mei tong	999999
+操盘	cao pan	999999
+草坪	cao ping	999999
+曹仁	cao ren	999999
+草神	cao shen	999999
+草书	cao shu	999999
+草台班子	cao tai ban zi	999999
+曹植	cao zhi	999999
+侧身	ce shen	999999
+测试资格	ce shi zi ge	999999
+曾舜晞	ceng shun xi	999999
+曾艳芬	ceng yan fen	999999
+茶百道	cha bai dao	999999
+查分	cha fen	999999
+茶馆	cha guan	999999
+茶姬	cha ji	999999
+差距	cha ju	999999
+查理芒格	cha li mang ge	999999
+查理苏	cha li su	999999
+刹那	cha na	999999
+茶瀑布	cha pu bu	999999
+查无此人	cha wu ci ren	999999
+茶颜悦色	cha yan yue se	999999
+茶园	cha yuan	999999
+柴油	chai you	999999
+禅吞	chan tun	999999
+产业	chan ye	999999
+常伴	chang ban	999999
+常冰玉	chang bing yu	999999
+长城	chang cheng	999999
+长春	chang chun	999999
+常德	chang de	999999
+场地费	chang di fei	999999
+长电科技	chang dian ke ji	999999
+嫦娥	chang e	999999
+场馆	chang guan	999999
+长恨歌	chang hen ge	999999
+长虹	chang hong	999999
+常华森	chang hua sen	999999
+长会	chang hui	999999
+昌吉	chang ji	999999
+长江	chang jiang	999999
+长江存储	chang jiang cun chu	999999
+常晋	chang jin	999999
+肠镜	chang jing	999999
+长剧	chang ju	999999
+长乐	chang le	999999
+长鸣玉	chang ming yu	999999
+昌平	chang ping	999999
+长崎	chang qi	999999
+长沙	chang sha	999999
+长沙队	chang sha dui	999999
+长沙市	chang sha shi	999999
+常山	chang shan	999999
+常山北明	chang shan bei ming	999999
+常胜	chang sheng	999999
+长生	chang sheng	999999
+常识	chang shi	999999
+长寿	chang shou	999999
+唱跳	chang tiao	999999
+长汀	chang ting	999999
+常相见	chang xiang jian	999999
+长相思	chang xiang si	999999
+长兴	chang xing	999999
+长征	chang zheng	999999
+长征精神	chang zheng jing shen	999999
+长治	chang zhi	999999
+场周	chang zhou	999999
+常州	chang zhou	999999
+超导	chao dao	999999
+抄底	chao di	999999
+超点	chao dian	999999
+超跌	chao die	999999
+潮光	chao guang	999999
+超级兵	chao ji bing	999999
+超临界	chao lin jie	999999
+朝陇山	chao long shan	999999
+超模	chao mo	999999
+潮牌	chao pai	999999
+潮汕	chao shan	999999
+超威	chao wei	999999
+潮汐	chao xi	999999
+朝鲜	chao xian	999999
+抄写	chao xie	999999
+潮阳	chao yang	999999
+潮州	chao zhou	999999
+撤单	che dan	999999
+车队	che dui	999999
+车夫	che fu	999999
+车轱辘	che gu lu	999999
+车架号	che jia hao	999999
+车企	che qi	999999
+车手	che shou	999999
+车厢	che xiang	999999
+车展	che zhan	999999
+尘白	chen bai	999999
+尘白禁区	chen bai jin qu	999999
+陈伯	chen bo	999999
+衬布	chen bu	999999
+晨晨	chen chen	999999
+陈楚生	chen chu sheng	999999
+陈都灵	chen du ling	999999
+陈都灵工作室	chen du ling gong zuo shi	999999
+陈冠希	chen guan xi	999999
+陈赫	chen he	999999
+陈怀安	chen huai an	999999
+陈杰	chen jie	999999
+陈静	chen jing	999999
+陈浚铭	chen jun ming	999999
+陈坤	chen kun	999999
+陈粒	chen li	999999
+陈礼根	chen li gen	999999
+陈立农	chen li nong	999999
+陈琳	chen lin	999999
+陈璐	chen lu	999999
+陈梦	chen meng	999999
+陈敏	chen min	999999
+陈情令	chen qing ling	999999
+陈睿	chen rui	999999
+陈少熙	chen shao xi	999999
+陈思罕	chen si han	999999
+陈婷	chen ting	999999
+陈伟霆	chen wei ting	999999
+陈曦	chen xi	999999
+陈先生	chen xian sheng	999999
+陈晓	chen xiao	999999
+陈小春	chen xiao chun	999999
+陈砚周	chen yan zhou	999999
+陈瑶	chen yao	999999
+陈奕恒	chen yi heng	999999
+陈奕迅	chen yi xun	999999
+晨宇	chen yu	999999
+陈悦	chen yue	999999
+陈泽	chen ze	999999
+陈哲远	chen zhe yuan	999999
+陈子奚	chen zi xi	999999
+乘车	cheng che	999999
+丞丞	cheng cheng	999999
+承德	cheng de	999999
+成都	cheng du	999999
+成都混团世界杯	cheng du hun tuan shi jie bei	999999
+成都蒲江	cheng du pu jiang	999999
+成都市	cheng du shi	999999
+乘风	cheng feng	999999
+呈贡	cheng gong	999999
+城轨	cheng gui	999999
+成绩	cheng ji	999999
+惩戒	cheng jie	999999
+丞磊	cheng lei	999999
+成龙	cheng long	999999
+成团	cheng tuan	999999
+橙武	cheng wu	999999
+城乡	cheng xiang	999999
+成效	cheng xiao	999999
+程潇	cheng xiao	999999
+成毅	cheng yi	999999
+城中	cheng zhong	999999
+城主	cheng zhu	999999
+持仓	chi cang	999999
+蚩姹	chi cha	999999
+池昌旭	chi chang xu	999999
+赤峰	chi feng	999999
+吃饺子	chi jiao zi	999999
+吃满了	chi man le	999999
+持枪	chi qiang	999999
+赤天化	chi tian hua	999999
+赤兔	chi tu	999999
+持械入宋	chi xie ru song	999999
+叱咤	chi zha	999999
+池州	chi zhou	999999
+尺子	chi zi	999999
+冲出来	chong chu lai	999999
+重返未来	chong fan wei lai	999999
+冲高	chong gao	999999
+重号	chong hao	999999
+冲击波	chong ji bo	999999
+崇明	chong ming	999999
+重庆	chong qing	999999
+重庆警方	chong qing jing fang	999999
+重庆市	chong qing shi	999999
+重生	chong sheng	999999
+重塑	chong su	999999
+重映	chong ying	999999
+重铸	chong zhu	999999
+虫子	chong zi	999999
+重组	chong zu	999999
+丑狐	chou hu	999999
+抽齐	chou qi	999999
+抽签	chou qian	999999
+抽选	chou xuan	999999
+出版编辑	chu ban bian ji	999999
+处分	chu fen	999999
+楚河	chu he	999999
+初检	chu jian	999999
+出局	chu ju	999999
+储君	chu jun	999999
+出口	chu kou	999999
+楚岚	chu lan	999999
+出列	chu lie	999999
+楚钦	chu qin	999999
+初赛	chu sai	999999
+出生地	chu sheng di	999999
+初试	chu shi	999999
+出题老头	chu ti lao tou	999999
+出题人	chu ti ren	999999
+楚天龙	chu tian long	999999
+楚天龙股票	chu tian long gu piao	999999
+除夕	chu xi	999999
+出线	chu xian	999999
+初雪	chu xue	999999
+初遇	chu yu	999999
+出招	chu zhao	999999
+川超	chuan chao	999999
+川考	chuan kao	999999
+川木	chuan mu	999999
+川普	chuan pu	999999
+传奇组	chuan qi zu	999999
+穿山甲	chuan shan jia	999999
+传世	chuan shi	999999
+传说	chuan shuo	999999
+穿越者	chuan yue zhe	999999
+船长	chuan zhang	999999
+创新题	chuang xin ti	999999
+创新药	chuang xin yao	999999
+创业板	chuang ye ban	999999
+创造	chuang zao	999999
+锤石	chui shi	999999
+春哥	chun ge	999999
+春华	chun hua	999999
+春季赛	chun ji sai	999999
+春假	chun jia	999999
+春晚	chun wan	999999
+纯血	chun xue	999999
+纯阳	chun yang	999999
+春野樱	chun ye ying	999999
+纯稚	chun zhi	999999
+纯种	chun zhong	999999
+刺耳	ci er	999999
+刺骨	ci gu	999999
+次级	ci ji	999999
+刺激杯	ci ji bei	999999
+次卡	ci ka	999999
+刺客	ci ke	999999
+此刻的生活	ci ke de sheng huo	999999
+此刻的生活热度	ci ke de sheng huo re du	999999
+茨木	ci mu	999999
+此时	ci shi	999999
+磁石	ci shi	999999
+慈溪	ci xi	999999
+从江	cong jiang	999999
+从头再来	cong tou zai lai	999999
+凑单	cou dan	999999
+崔崔	cui cui	999999
+崔杋圭	cui fan gui	999999
+崔哥	cui ge	999999
+翠湖	cui hu	999999
+淬炼	cui lian	999999
+脆皮	cui pi	999999
+脆皮捏捏	cui pi nie nie	999999
+崔然竣	cui ran jun	999999
+脆升升	cui sheng sheng	999999
+崔秀彬	cui xiu bin	999999
+村霸	cun ba	999999
+村超联赛	cun chao lian sai	999999
+村委会	cun wei hui	999999
+存心	cun xin	999999
+痤疮	cuo chuang	999999
+错题本	cuo ti ben	999999
+搓玉	cuo yu	999999
+大安	da an	999999
+打暗区	da an qu	999999
+大巴黎	da ba li	999999
+大白鲨	da bai sha	999999
+大白兔	da bai tu	999999
+大班	da ban	999999
+大包菜	da bao cai	999999
+大保底	da bao di	999999
+大堡底	da bao di	999999
+大暴雨	da bao yu	999999
+大背头	da bei tou	999999
+大比分	da bi fen	999999
+大表哥	da biao ge	999999
+大斌	da bin	999999
+大冰	da bing	999999
+大菠萝	da bo luo	999999
+大吵	da chao	999999
+大超	da chao	999999
+大成功	da cheng gong	999999
+大虫子	da chong zi	999999
+大川	da chuan	999999
+大船	da chuan	999999
+达川区	da chuan qu	999999
+达达利亚	da da li ya	999999
+大当家	da dang jia	999999
+搭电	da dian	999999
+大电视	da dian shi	999999
+大跌	da die	999999
+大都会	da du hui	999999
+大额存单业务	da e cun dan ye wu	999999
+大耳狗	da er gou	999999
+大反弹	da fan tan	999999
+大飞	da fei	999999
+大非农	da fei nong	999999
+大肥鱼	da fei yu	999999
+大风	da feng	999999
+大富	da fu	999999
+大更新	da geng xin	999999
+大观	da guan	999999
+大鬼	da gui	999999
+大国	da guo	999999
+大海啸	da hai xiao	999999
+大汉	da han	999999
+大和平	da he ping	999999
+打和平	da he ping	999999
+大黑塔	da hei ta	999999
+大红砖	da hong zhuan	999999
+大后期	da hou qi	999999
+打虎	da hu	999999
+大花轿	da hua jiao	999999
+大黄	da huang	999999
+大会员	da hui yuan	999999
+妲己	da ji	999999
+大鸡蛋	da ji dan	999999
+打击感	da ji gan	999999
+打假	da jia	999999
+大加强	da jia qiang	999999
+搭肩	da jian	999999
+大疆	da jiang	999999
+大江大河	da jiang da he	999999
+大姐	da jie	999999
+大结局	da jie ju	999999
+大金镯子	da jin zhuo zi	999999
+打卡点	da ka dian	999999
+大课间	da ke jian	999999
+达拉斯	da la si	999999
+大乐透	da le tou	999999
+大利好	da li hao	999999
+大丽花	da li hua	999999
+大理寺	da li si	999999
+大连	da lian	999999
+大莲花	da lian hua	999999
+大联盟	da lian meng	999999
+大量出没	da liang chu mo	999999
+大龙	da long	999999
+打龙	da long	999999
+大陆	da lu	999999
+大乱斗	da luan dou	999999
+达洛特	da luo te	999999
+大麦	da mai	999999
+大满贯	da man guan	999999
+大美	da mei	999999
+大盟约	da meng yue	999999
+大莫	da mo	999999
+大模型	da mo xing	999999
+达妮卡	da ni ka	999999
+大盘	da pan	999999
+大棚	da peng	999999
+打平	da ping	999999
+大屏幕	da ping mu	999999
+打破	da po	999999
+大旗	da qi	999999
+大气层	da qi ceng	999999
+大奇迹日	da qi ji ri	999999
+大庆	da qing	999999
+打人	da ren	999999
+大伞	da san	999999
+大蛇丸	da she wan	999999
+大胜	da sheng	999999
+大使	da shi	999999
+大师	da shi	999999
+大师赛	da shi sai	999999
+大树	da shu	999999
+打输	da shu	999999
+大司马	da si ma	999999
+打太极	da tai ji	999999
+大唐	da tang	999999
+大套	da tao	999999
+大田	da tian	999999
+大跳水	da tiao shui	999999
+大同	da tong	999999
+大通	da tong	999999
+大头儿子	da tou er zi	999999
+大头贴	da tou tie	999999
+打团	da tuan	999999
+大腕	da wan	999999
+大湾区	da wan qu	999999
+大王饶命	da wang rao ming	999999
+大卫	da wei	999999
+大物	da wu	999999
+大雾	da wu	999999
+大西洋	da xi yang	999999
+大心脏	da xin zang	999999
+大熊猫	da xiong mao	999999
+大熊雨林	da xiong yu lin	999999
+大雪	da xue	999999
+大学城	da xue cheng	999999
+大学路	da xue lu	999999
+大炎	da yan	999999
+大雁塔	da yan ta	999999
+大阳线	da yang xian	999999
+大药房	da yao fang	999999
+大营	da ying	999999
+大雨	da yu	999999
+大月亮	da yue liang	999999
+大闸蟹	da zha xie	999999
+大战	da zhan	999999
+大涨	da zhang	999999
+大涨了	da zhang le	999999
+大招	da zhao	999999
+大侦探	da zhen tan	999999
+大正	da zheng	999999
+大众	da zhong	999999
+大周	da zhou	999999
+打洲	da zhou	999999
+达州	da zhou	999999
+大主宰	da zhu zai	999999
+达子	da zi	999999
+大作文	da zuo wen	999999
+代币	dai bi	999999
+呆呆	dai dai	999999
+代购费	dai gou fei	999999
+戴冠	dai guan	999999
+代号鸢	dai hao yuan	999999
+代课	dai ke	999999
+代扣	dai kou	999999
+贷款	dai kuan	999999
+呆毛	dai mao	999999
+戴帽子的猫	dai mao zi de mao	999999
+代拍	dai pai	999999
+戴平辉	dai ping hui	999999
+带球	dai qiu	999999
+代取	dai qu	999999
+带土	dai tu	999999
+戴因	dai yin	999999
+代勇	dai yong	999999
+代孕	dai yun	999999
+单打	dan da	999999
+单带	dan dai	999999
+蛋蛋黑	dan dan hei	999999
+单刀	dan dao	999999
+丹东	dan dong	999999
+单方	dan fang	999999
+单挂	dan gua	999999
+丹恒	dan heng	999999
+蛋烘糕	dan hong gao	999999
+单节	dan jie	999999
+弹壳	dan ke	999999
+丹麦	dan mai	999999
+弹幕	dan mu	999999
+丹妮	dan ni	999999
+丹尼	dan ni	999999
+单三	dan san	999999
+单杀	dan sha	999999
+弹头	dan tou	999999
+单依纯	dan yi chun	999999
+单元楼	dan yuan lou	999999
+蛋仔派对	dan zai pai dui	999999
+担责	dan ze	999999
+儋州	dan zhou	999999
+档案	dang an	999999
+铛铛	dang dang	999999
+党的二十届五中全会	dang de er shi jie wu zhong quan hui	999999
+挡风	dang feng	999999
+党建	dang jian	999999
+党课	dang ke	999999
+当事人	dang shi ren	999999
+党委	dang wei	999999
+党校	dang xiao	999999
+党员	dang yuan	999999
+导播	dao bo	999999
+导弹	dao dan	999999
+捣蛋	dao dan	999999
+道德经	dao de jing	999999
+道法	dao fa	999999
+刀锋	dao feng	999999
+刀锋宝贝	dao feng bao bei	999999
+倒钩	dao gou	999999
+道诡异仙	dao gui yi xian	999999
+到考场了	dao kao chang le	999999
+刀郎	dao lang	999999
+悼念	dao nian	999999
+刀皮	dao pi	999999
+稻妻	dao qi	999999
+倒三角	dao san jiao	999999
+刀塔	dao ta	999999
+导图	dao tu	999999
+到校	dao xiao	999999
+导游证	dao you zheng	999999
+刀鱼	dao yu	999999
+刀宗	dao zong	999999
+德芙	de fu	999999
+德国	de guo	999999
+德国杯	de guo bei	999999
+德国防部	de guo fang bu	999999
+德甲	de jia	999999
+德莱文	de lai wen	999999
+德玛西亚	de ma xi ya	999999
+德明利	de ming li	999999
+德文	de wen	999999
+得闲谨制	de xian jin zhi	999999
+德训鞋	de xun xie	999999
+德阳	de yang	999999
+德云社	de yun she	999999
+德智	de zhi	999999
+德州	de zhou	999999
+德子	de zi	999999
+邓艾	deng ai	999999
+登场	deng chang	999999
+邓超	deng chao	999999
+灯灯	deng deng	999999
+等掉	deng diao	999999
+登顶	deng ding	999999
+等风	deng feng	999999
+登高	deng gao	999999
+登哥	deng ge	999999
+灯光节	deng guang jie	999999
+灯火	deng huo	999999
+邓佳鑫	deng jia xin	999999
+邓肯	deng ken	999999
+等离子	deng li zi	999999
+邓伦	deng lun	999999
+灯塔	deng ta	999999
+等位	deng wei	999999
+邓为	deng wei	999999
+灯影	deng ying	999999
+登月	deng yue	999999
+邓紫棋	deng zi qi	999999
+迪拜	di bai	999999
+低饱和	di bao he	999999
+地产	di chan	999999
+滴滴	di di	999999
+蒂蒂	di di	999999
+敌敌畏	di di wei	999999
+敌对	di dui	999999
+第二局	di er ju	999999
+迪迩十一号	di er shi yi hao	999999
+低精力	di jing li	999999
+迪卡侬	di ka nong	999999
+低开	di kai	999999
+抵抗者	di kang zhe	999999
+底裤	di ku	999999
+地理老师	di li lao shi	999999
+迪丽热巴	di li re ba	999999
+滴露	di lu	999999
+地偶	di ou	999999
+地平线	di ping xian	999999
+地球	di qiu	999999
+地热	di re	999999
+狄仁杰	di ren jie	999999
+第三局	di san ju	999999
+迪桑特	di sang te	999999
+地生	di sheng	999999
+第十六届中国航展	di shi liu jie zhong guo hang zhan	999999
+迪士尼	di shi ni	999999
+低收入	di shou ru	999999
+地鼠	di shu	999999
+地天	di tian	999999
+地铁	di tie	999999
+第五人格	di wu ren ge	999999
+第一场雪	di yi chang xue	999999
+第一阶段	di yi jie duan	999999
+第一课	di yi ke	999999
+第一赛段	di yi sai duan	999999
+地震	di zhen	999999
+地质	di zhi	999999
+滇池	dian chi	999999
+电刀	dian dao	999999
+点卷	dian juan	999999
+电科	dian ke	999999
+典礼	dian li	999999
+电力	dian li	999999
+点球	dian qiu	999999
+点球大战	dian qiu da zhan	999999
+点券	dian quan	999999
+点天灯	dian tian deng	999999
+电影票	dian ying piao	999999
+电影小镇	dian ying xiao zhen	999999
+电影院	dian ying yuan	999999
+电诈	dian zha	999999
+电子	dian zi	999999
+电子版	dian zi ban	999999
+貂蝉	diao chan	999999
+掉点	diao dian	999999
+雕哥	diao ge	999999
+掉面	diao mian	999999
+吊图	diao tu	999999
+钓鱼佬	diao yu lao	999999
+叠宝袋	die bao dai	999999
+叠层	die ceng	999999
+叠层手	die ceng shou	999999
+跌停	die ting	999999
+叠纸	die zhi	999999
+定榜	ding bang	999999
+丁程鑫	ding cheng xin	999999
+叮当猫	ding dang mao	999999
+定格	ding ge	999999
+定轨	ding gui	999999
+丁俊晖	ding jun hui	999999
+定理	ding li	999999
+顶流	ding liu	999999
+町田	ding tian	999999
+定投	ding tou	999999
+定义判断	ding yi pan duan	999999
+丁禹兮	ding yu xi	999999
+丁肇中	ding zhao zhong	999999
+丁真	ding zhen	999999
+丁主任	ding zhu ren	999999
+钉子	ding zi	999999
+丢球	diu qiu	999999
+丢子	diu zi	999999
+东百	dong bai	999999
+东北	dong bei	999999
+动笔	dong bi	999999
+东部战区	dong bu zhan qu	999999
+懂车帝	dong che di	999999
+东城	dong cheng	999999
+冬窗	dong chuang	999999
+冬促	dong cu	999999
+东东	dong dong	999999
+东方红	dong fang hong	999999
+东风	dong feng	999999
+冬宫	dong gong	999999
+东莞	dong guan	999999
+东海	dong hai	999999
+东航	dong hang	999999
+冻河	dong he	999999
+动画区	dong hua qu	999999
+冻僵	dong jiang	999999
+东京	dong jing	999999
+冻梨	dong li	999999
+董路	dong lu	999999
+动漫共和国	dong man gong he guo	999999
+董明珠	dong ming zhu	999999
+东南	dong nan	999999
+东南亚	dong nan ya	999999
+东鹏特饮	dong peng te yin	999999
+东契奇	dong qi qi	999999
+冬日	dong ri	999999
+董事	dong shi	999999
+董思成	dong si cheng	999999
+冬天	dong tian	999999
+动物城	dong wu cheng	999999
+东五环	dong wu huan	999999
+东玄	dong xuan	999999
+东映	dong ying	999999
+动员	dong yuan	999999
+冬至	dong zhi	999999
+豆瓣	dou ban	999999
+豆包	dou bao	999999
+豆包飞书	dou bao fei shu	999999
+豆包团队	dou bao tuan dui	999999
