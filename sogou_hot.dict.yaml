@@ -36,24 +36,22 @@ use_preset_vocabulary: true
 阿玛尼	a ma ni	999999
 阿米娅	a mi ya	999999
 阿嬷	a mo	999999
-阿莫斯	a mo si	999999
 阿莫西林	a mo xi lin	999999
 阿努比斯	a nu bi si	999999
 阿森纳	a sen na	999999
 阿斯加德	a si jia de	999999
 阿斯卡纶	a si ka lun	999999
-阿斯莫代	a si mo dai	999999
 阿司匹林	a si pi lin	999999
 阿特拉斯	a te la si	999999
 阿瓦隆	a wa long	999999
 阿维塔	a wei ta	999999
 阿信	a xin	999999
 阿星	a xing	999999
-爱藏	ai cang	999999
 爱国	ai guo	999999
 爱国者	ai guo zhe	999999
 艾克	ai ke	999999
 爱丽	ai li	999999
+爱丽家居	ai li jia ju	999999
 艾莲	ai lian	999999
 艾琳	ai lin	999999
 爱玛	ai ma	999999
@@ -70,13 +68,12 @@ use_preset_vocabulary: true
 爱笑	ai xiao	999999
 爱音	ai yin	999999
 艾因	ai yin	999999
-安保三文件	an bao san wen jian	999999
 安倍	an bei	999999
 暗沉	an chen	999999
 安东	an dong	999999
 安东尼	an dong ni	999999
+安徽旋力特钢公司	an hui xuan li te gang gong si	999999
 安记	an ji	999999
-安记食品	an ji shi pin	999999
 安姐	an jie	999999
 暗金	an jin	999999
 安乐无忧	an le wu you	999999
@@ -85,7 +82,11 @@ use_preset_vocabulary: true
 安琪拉	an qi la	999999
 安乾镐	an qian gao	999999
 暗区突围	an qu tu wei	999999
+鞍山公安	an shan gong an	999999
+鞍山警方	an shan jing fang	999999
 安踏	an ta	999999
+安踏篮球	an ta lan qiu	999999
+安雯	an wen	999999
 暗星	an xing	999999
 安宥真	an you zhen	999999
 奥巴马	ao ba ma	999999
@@ -97,7 +98,6 @@ use_preset_vocabulary: true
 奥迪	ao di	999999
 奥丁	ao ding	999999
 奥恩	ao en	999999
-澳弘	ao hong	999999
 奥拉夫	ao la fu	999999
 奥利	ao li	999999
 澳门回归	ao men hui gui	999999
@@ -118,611 +118,18 @@ use_preset_vocabulary: true
 鏖战	ao zhan	999999
 袄子	ao zi	999999
 把把	ba ba	999999
-八村	ba cun	999999
-八村垒	ba cun lei	999999
 巴旦木	ba dan mu	999999
 巴德	ba de	999999
 巴蒂	ba di	999999
 八段锦	ba duan jin	999999
-巴恩	ba en	999999
 巴恩斯	ba en si	999999
 巴菲特	ba fei te	999999
 巴哥	ba ge	999999
 八花	ba hua	999999
 巴克什	ba ke shen	999999
 巴克十	ba ke shi	999999
+巴拉圭	ba la gui	999999
 巴黎世家	ba li shi jia	999999
 巴伦	ba lun	999999
 巴萨	ba sa	999999
 芭莎	ba sha	999999
-霸体位	ba ti wei	999999
-霸王	ba wang	999999
-霸王别姬	ba wang bie ji	999999
-霸王茶姬	ba wang cha ji	999999
-八尾	ba wei	999999
-八喜	ba xi	999999
-巴西	ba xi	999999
-八仙	ba xian	999999
-八项规定精神	ba xiang gui ding jing shen	999999
-霸业	ba ye	999999
-八音	ba yin	999999
-八音窍	ba yin qiao	999999
-鲅鱼	ba yu	999999
-鲅鱼饺子	ba yu jiao zi	999999
-鲅鱼水饺	ba yu shui jiao	999999
-百傲化学	bai ao hua xue	999999
-百包	bai bao	999999
-败笔	bai bi	999999
-白菜肉	bai cai rou	999999
-白菜猪肉	bai cai zhu rou	999999
-白车	bai che	999999
-白吃	bai chi	999999
-百川	bai chuan	999999
-百度	bai du	999999
-白厄	bai e	999999
-白宫	bai gong	999999
-白花	bai hua	999999
-百花	bai hua	999999
-百花杀	bai hua sha	999999
-白敬亭	bai jing ting	999999
-白兰	bai lan	999999
-白磊	bai lei	999999
-百里守约	bai li shou yue	999999
-白脸	bai lian	999999
-白鹿	bai lu	999999
-白茫茫	bai mang mang	999999
-白面具	bai mian ju	999999
-白拿	bai na	999999
-拜仁	bai ren	999999
-白鲨	bai sha	999999
-白蛇	bai she	999999
-百胜	bai sheng	999999
-百事	bai shi	999999
-百事可乐	bai shi ke le	999999
-百世书	bai shi shu	999999
-白条	bai tiao	999999
-百万撤离	bai wan che li	999999
-白小白	bai xiao bai	999999
-白小纯	bai xiao chun	999999
-白小纯杂志	bai xiao chun za zhi	999999
-白雪皑皑	bai xue ai ai	999999
-白雪公主	bai xue gong zhu	999999
-百业战	bai ye zhan	999999
-白银城	bai yin cheng	999999
-白银之城	bai yin zhi cheng	999999
-白玉兰	bai yu lan	999999
-柏源	bai yuan	999999
-白月魁	bai yue kui	999999
-白云苍	bai yun cang	999999
-白泽	bai ze	999999
-百战	bai zhan	999999
-败者组	bai zhe zu	999999
-白昼	bai zhou	999999
-白字	bai zi	999999
-半导体出口法案	ban dao ti chu kou fa an	999999
-板蓝根	ban lan gen	999999
-半马	ban ma	999999
-半亩花田	ban mu hua tian	999999
-版权	ban quan	999999
-半生	ban sheng	999999
-伴生金	ban sheng jin	999999
-版图	ban tu	999999
-伴舞	ban wu	999999
-半血	ban xue	999999
-板鸭	ban ya	999999
-扮演者	ban yan zhe	999999
-邦布	bang bu	999999
-绑关系	bang guan xi	999999
-榜首	bang shou	999999
-爆爆爆	bao bao bao	999999
-宝贝们	bao bei men	999999
-鲍勃	bao bo	999999
-包出来	bao chu lai	999999
-保单	bao dan	999999
-爆蛋	bao dan	999999
-宝儿姐	bao er jie	999999
-包法	bao fa	999999
-爆发夜	bao fa ye	999999
-爆缸	bao gang	999999
-宝格丽	bao ge li	999999
-保级	bao ji	999999
-包饺砸	bao jiao za	999999
-包饺子	bao jiao zi	999999
-爆金币	bao jin bi	999999
-宝可梦	bao ke meng	999999
-宝来	bao lai	999999
-宝蓝	bao lan	999999
-堡垒之夜	bao lei zhi ye	999999
-宝莲灯	bao lian deng	999999
-爆料	bao liao	999999
-宝马	bao ma	999999
-宝能	bao neng	999999
-爆能	bao neng	999999
-保暖	bao nuan	999999
-豹女	bao nv	999999
-爆破	bao po	999999
-保人	bao ren	999999
-包上恩	bao shang en	999999
-保时捷	bao shi jie	999999
-保亭	bao ting	999999
-保卫战	bao wei zhan	999999
-保险公司	bao xian gong si	999999
-保险箱	bao xian xiang	999999
-暴雨	bao yu	999999
-爆炸波	bao zha bo	999999
-宝珠	bao zhu	999999
-宝子们	bao zi men	999999
-卑鄙	bei bi	999999
-悲惨世界	bei can shi jie	999999
-北川	bei chuan	999999
-北大	bei da	999999
-被盗	bei dao	999999
-贝蒂斯	bei di si	999999
-北斗	bei dou	999999
-倍儿	bei er	999999
-贝儿	bei er	999999
-贝尔	bei er	999999
-北伐	bei fa	999999
-北风	bei feng	999999
-北航	bei hang	999999
-北京昌平警方	bei jing chang ping jing fang	999999
-北京人	bei jing ren	999999
-北京时间	bei jing shi jian	999999
-贝利	bei li	999999
-贝林	bei lin	999999
-贝岭	bei ling	999999
-北面	bei mian	999999
-背屏	bei ping	999999
-北汽	bei qi	999999
-北上	bei shang	999999
-背身	bei shen	999999
-倍思	bei si	999999
-北宋	bei song	999999
-北特	bei te	999999
-杯贴	bei tie	999999
-背头	bei tou	999999
-北子哥	bei zi ge	999999
-奔驰	ben chi	999999
-本菲卡	ben fei ka	999999
-奔跑吧	ben pao ba	999999
-奔腾	ben teng	999999
-本田	ben tian	999999
-本源	ben yuan	999999
-本质	ben zhi	999999
-笨重	ben zhong	999999
-蹦床	beng chuang	999999
-崩坏	beng huai	999999
-崩坏星穹铁道	beng huai xing qiong tie dao	999999
-崩卡	beng ka	999999
-崩铁	beng tie	999999
-毕巴	bi ba	999999
-比比拉布	bi bi la bu	999999
-毕尔巴鄂	bi er ba e	999999
-庇护所	bi hu suo	999999
-庇护者	bi hu zhe	999999
-壁画	bi hua	999999
-哔哩哔哩	bi li bi li	999999
-避难所	bi nan suo	999999
-比萨	bi sa	999999
-必胜	bi sheng	999999
-碧水	bi shui	999999
-比特币	bi te bi	999999
-避险	bi xian	999999
-比亚迪	bi ya di	999999
-碧瑶	bi yao	999999
-边伯贤	bian bo xian	999999
-蝙蝠	bian fu	999999
-蝙蝠侠	bian fu xia	999999
-编个丈夫	bian ge zhang fu	999999
-扁鹊	bian que	999999
-变体	bian ti	999999
-变天	bian tian	999999
-变形计	bian xing ji	999999
-编译着色器	bian yi zhuo se qi	999999
-边狱巴士	bian yu ba shi	999999
-变种	bian zhong	999999
-变种人	bian zhong ren	999999
-标杆	biao gan	999999
-彪哥	biao ge	999999
-彪马	biao ma	999999
-标普	biao pu	999999
-表态	biao tai	999999
-标语	biao yu	999999
-别克	bie ke	999999
-别来无恙	bie lai wu yang	999999
-彬哥	bin ge	999999
-斌哥	bin ge	999999
-宾利	bin li	999999
-冰碴子	bing cha zi	999999
-冰点	bing dian	999999
-冰墩墩	bing dun dun	999999
-冰粉	bing fen	999999
-冰柜	bing gui	999999
-病患	bing huan	999999
-冰甲	bing jia	999999
-槟榔	bing lang	999999
-病理	bing li	999999
-冰凌花	bing ling hua	999999
-兵马俑	bing ma yong	999999
-冰女	bing nv	999999
-冰神	bing shen	999999
-兵书	bing shu	999999
-冰霜	bing shuang	999999
-冰糖葫芦	bing tang hu lu	999999
-冰箱贴	bing xiang tie	999999
-冰雪大世界	bing xue da shi jie	999999
-冰雪奇缘	bing xue qi yuan	999999
-冰之女皇	bing zhi nv huang	999999
-冰主	bing zhu	999999
-病猪	bing zhu	999999
-波比	bo bi	999999
-波波	bo bo	999999
-博德	bo de	999999
-剥夺	bo duo	999999
-伯恩	bo en	999999
-伯恩茅斯	bo en mao si	999999
-博尔特	bo er te	999999
-播放	bo fang	999999
-伯哥	bo ge	999999
-波及	bo ji	999999
-薄肌	bo ji	999999
-铂金	bo jin	999999
-伯爵	bo jue	999999
-博君一肖	bo jun yi xiao	999999
-博洛尼亚	bo luo ni ya	999999
-波奇	bo qi	999999
-薄巧	bo qiao	999999
-般若	bo re	999999
-博人	bo ren	999999
-波司登	bo si deng	999999
-波特	bo te	999999
-波提欧	bo ti ou	999999
-博文路	bo wen lu	999999
-伯牙	bo ya	999999
-伯牙绝弦	bo ya jue xian	999999
-波音	bo yin	999999
-博越	bo yue	999999
-不包了	bu bao le	999999
-补测	bu ce	999999
-布袋	bu dai	999999
-不冻耳朵	bu dong er duo	999999
-不凡	bu fan	999999
-不会包	bu hui bao	999999
-捕获	bu huo	999999
-捕获明光	bu huo ming guang	999999
-部件	bu jian	999999
-不快乐	bu kuai le	999999
-布拉加	bu la jia	999999
-不莱梅	bu lai mei	999999
-布朗	bu lang	999999
-布朗尼	bu lang ni	999999
-布灵	bu ling	999999
-布隆	bu long	999999
-布伦特	bu lun te	999999
-部落	bu luo	999999
-布洛芬	bu luo fen	999999
-不屈	bu qu	999999
-不烧心	bu shao xin	999999
-补时	bu shi	999999
-补水	bu shui	999999
-布斯克茨	bu si ke ci	999999
-不素之霸	bu su zhi ba	999999
-不同步	bu tong bu	999999
-不为人知的故事	bu wei ren zhi de gu shi	999999
-不限量	bu xian liang	999999
-步行	bu xing	999999
-步行者队	bu xing zhe dui	999999
-不朽	bu xiu	999999
-布艺	bu yi	999999
-布衣	bu yi	999999
-不造车	bu zao che	999999
-布展日	bu zhan ri	999999
-补作业	bu zuo ye	999999
-猜猜我是谁	cai cai wo shi shui	999999
-彩窗	cai chuang	999999
-菜刀	cai dao	999999
-彩灯	cai deng	999999
-蔡冬冬	cai dong dong	999999
-踩断	cai duan	999999
-财富自由	cai fu zi you	999999
-财哥	cai ge	999999
-彩虹	cai hong	999999
-彩胶	cai jiao	999999
-蔡磊	cai lei	999999
-材料包	cai liao bao	999999
-彩色的明天	cai se de ming tian	999999
-财神	cai shen	999999
-财神爷	cai shen ye	999999
-蔡司	cai si	999999
-彩田路	cai tian lu	999999
-踩头	cai tou	999999
-蔡文姬	cai wen ji	999999
-蔡徐坤	cai xu kun	999999
-蔡依林	cai yi lin	999999
-彩玉	cai yu	999999
-彩云	cai yun	999999
-财政部	cai zheng bu	999999
-残虹	can hong	999999
-蚕丝	can si	999999
-残雪	can xue	999999
-参议院	can yi yuan	999999
-蚕蛹	can yong	999999
-沧海琴声	cang hai qin sheng	999999
-沧澜	cang lan	999999
-苍穹	cang qiong	999999
-沧元图	cang yuan tu	999999
-曹操	cao cao	999999
-草稿箱	cao gao xiang	999999
-草根	cao gen	999999
-草坪	cao ping	999999
-曹仁	cao ren	999999
-草神	cao shen	999999
-草台班子	cao tai ban zi	999999
-曹植	cao zhi	999999
-侧身	ce shen	999999
-曾舜晞	ceng shun xi	999999
-茶百道	cha bai dao	999999
-差不多冬至	cha bu duo dong zhi	999999
-茶馆	cha guan	999999
-茶姬	cha ji	999999
-差距	cha ju	999999
-查理苏	cha li su	999999
-茶瀑布	cha pu bu	999999
-查无此人	cha wu ci ren	999999
-茶颜悦色	cha yan yue se	999999
-茶艺	cha yi	999999
-茶园	cha yuan	999999
-柴油	chai you	999999
-铲雪车	chan xue che	999999
-长城	chang cheng	999999
-长春	chang chun	999999
-长春莲花山	chang chun lian hua shan	999999
-嫦娥	chang e	999999
-长虹	chang hong	999999
-常华森	chang hua sen	999999
-长津湖	chang jin hu	999999
-长津湖冰雕连	chang jin hu bing diao lian	999999
-长津湖战场	chang jin hu zhan chang	999999
-长津湖战役	chang jin hu zhan yi	999999
-长津精神	chang jin jing shen	999999
-肠镜	chang jing	999999
-长镜头	chang jing tou	999999
-长鸣玉	chang ming yu	999999
-长沙	chang sha	999999
-常山北明	chang shan bei ming	999999
-长生	chang sheng	999999
-常识	chang shi	999999
-唱跳	chang tiao	999999
-畅通	chang tong	999999
-长相思	chang xiang si	999999
-嫦小娥	chang xiao e	999999
-长征	chang zheng	999999
-超导	chao dao	999999
-超点	chao dian	999999
-超抖	chao dou	999999
-潮光	chao guang	999999
-超话小主持人	chao hua xiao zhu chi ren	999999
-超级兵	chao ji bing	999999
-超级英雄	chao ji ying xiong	999999
-超级月亮	chao ji yue liang	999999
-超模	chao mo	999999
-潮牌	chao pai	999999
-钞票	chao piao	999999
-超人类	chao ren lei	999999
-超声电子	chao sheng dian zi	999999
-超威	chao wei	999999
-潮汐	chao xi	999999
-超英	chao ying	999999
-撤档	che dang	999999
-车队	che dui	999999
-澈清	che qing	999999
-车手	che shou	999999
-彻子	che zi	999999
-尘白	chen bai	999999
-尘白禁区	chen bai jin qu	999999
-陈伯	chen bo	999999
-陈波	chen bo	999999
-晨晨	chen chen	999999
-陈楚生	chen chu sheng	999999
-陈都灵	chen du ling	999999
-陈冠希	chen guan xi	999999
-陈赫	chen he	999999
-陈挥文	chen hui wen	999999
-陈极	chen ji	999999
-陈景福	chen jing fu	999999
-陈浚铭	chen jun ming	999999
-陈坤	chen kun	999999
-陈粒	chen li	999999
-陈立农	chen li nong	999999
-陈默	chen mo	999999
-陈情令	chen qing ling	999999
-陈睿	chen rui	999999
-陈数	chen shu	999999
-陈思罕	chen si han	999999
-陈伟霆	chen wei ting	999999
-陈晓	chen xiao	999999
-陈小春	chen xiao chun	999999
-陈雪	chen xue	999999
-陈瑶	chen yao	999999
-陈耀	chen yao	999999
-陈奕恒	chen yi heng	999999
-陈奕迅	chen yi xun	999999
-晨宇	chen yu	999999
-陈玉萌	chen yu meng	999999
-陈泽	chen ze	999999
-陈子奚	chen zi xi	999999
-乘车	cheng che	999999
-丞丞	cheng cheng	999999
-诚诚	cheng cheng	999999
-成都一诊	cheng du yi zhen	999999
-成飞	cheng fei	999999
-乘风	cheng feng	999999
-城轨	cheng gui	999999
-成何体统	cheng he ti tong	999999
-惩戒	cheng jie	999999
-丞磊	cheng lei	999999
-成龙	cheng long	999999
-乘区	cheng qu	999999
-成团	cheng tuan	999999
-成效	cheng xiao	999999
-程潇	cheng xiao	999999
-成毅	cheng yi	999999
-城中	cheng zhong	999999
-城主	cheng zhu	999999
-乘组	cheng zu	999999
-赤壁赋	chi bi fu	999999
-吃不吃饺子	chi bu chi jiao zi	999999
-蚩姹	chi cha	999999
-吃饺子	chi jiao zi	999999
-吃饺子啦	chi jiao zi la	999999
-吃满了	chi man le	999999
-吃啥馅	chi sha xian	999999
-迟述	chi shu	999999
-吃汤圆	chi tang yuan	999999
-赤兔	chi tu	999999
-持械	chi xie	999999
-尺子	chi zi	999999
-冲出来	chong chu lai	999999
-重返未来	chong fan wei lai	999999
-冲击波	chong ji bo	999999
-重楼	chong lou	999999
-重庆市委	chong qing shi wei	999999
-重庆市委常委会	chong qing shi wei chang wei hui	999999
-重燃	chong ran	999999
-重赛	chong sai	999999
-重生	chong sheng	999999
-重塑	chong su	999999
-重铸	chong zhu	999999
-虫子	chong zi	999999
-重组	chong zu	999999
-丑角	chou jue	999999
-抽卡记录	chou ka ji lu	999999
-抽签	chou qian	999999
-出版编辑	chu ban bian ji	999999
-初见日	chu jian ri	999999
-出列	chu lie	999999
-楚钦	chu qin	999999
-楚然	chu ran	999999
-初生	chu sheng	999999
-出师表	chu shi biao	999999
-出题人	chu ti ren	999999
-楚天龙	chu tian long	999999
-初遇	chu yu	999999
-出招	chu zhao	999999
-川超	chuan chao	999999
-川美	chuan mei	999999
-川木	chuan mu	999999
-川普	chuan pu	999999
-穿山甲	chuan shan jia	999999
-传世	chuan shi	999999
-传说	chuan shuo	999999
-传说精灵	chuan shuo jing ling	999999
-穿越者	chuan yue zhe	999999
-船长	chuan zhang	999999
-创新药	chuang xin yao	999999
-创业板	chuang ye ban	999999
-创造	chuang zao	999999
-锤石	chui shi	999999
-春哥	chun ge	999999
-春华	chun hua	999999
-春联	chun lian	999999
-纯妹妹	chun mei mei	999999
-春晚	chun wan	999999
-纯血	chun xue	999999
-纯阳	chun yang	999999
-纯爷	chun ye	999999
-春野樱	chun ye ying	999999
-纯稚	chun zhi	999999
-纯种	chun zhong	999999
-慈爱	ci ai	999999
-刺耳	ci er	999999
-刺骨	ci gu	999999
-次级	ci ji	999999
-刺激杯	ci ji bei	999999
-次卡	ci ka	999999
-刺客	ci ke	999999
-此刻的生活	ci ke de sheng huo	999999
-此时	ci shi	999999
-磁石	ci shi	999999
-辞章	ci zhang	999999
-从严治党	cong yan zhi dang	999999
-崔崔	cui cui	999999
-崔哥	cui ge	999999
-催氪	cui ke	999999
-淬炼	cui lian	999999
-淬炼时代	cui lian shi dai	999999
-崔培军	cui pei jun	999999
-脆皮	cui pi	999999
-脆皮捏捏	cui pi nie nie	999999
-崔然竣	cui ran jun	999999
-脆升升	cui sheng sheng	999999
-崔秀彬	cui xiu bin	999999
-村驴家麻辣烫	cun lv jia ma la tang	999999
-村驴家食品	cun lv jia shi pin	999999
-村田晃大	cun tian huang da	999999
-存心	cun xin	999999
-搓汤圆	cuo tang yuan	999999
-打暗区	da an qu	999999
-大巴黎	da ba li	999999
-大白鲨	da bai sha	999999
-大白兔	da bai tu	999999
-大班	da ban	999999
-大阪钢巴	da ban gang ba	999999
-大保底	da bao di	999999
-大堡底	da bao di	999999
-大背头	da bei tou	999999
-大奔	da ben	999999
-大冰	da bing	999999
-大菠萝	da bo luo	999999
-大超	da chao	999999
-大成功	da cheng gong	999999
-大虫子	da chong zi	999999
-大川	da chuan	999999
-大船	da chuan	999999
-大葱肉	da cong rou	999999
-达达利亚	da da li ya	999999
-搭电	da dian	999999
-大跌	da die	999999
-大都会	da du hui	999999
-大额红包	da e hong bao	999999
-大耳狗	da er gou	999999
-大房	da fang	999999
-大飞	da fei	999999
-大肥鱼	da fei yu	999999
-大风寒潮蓝色预警	da feng han chao lan se yu jing	999999
-大更新	da geng xin	999999
-大鬼	da gui	999999
-大国	da guo	999999
-大过节的	da guo jie de	999999
-大汉	da han	999999
-大和平	da he ping	999999
-打和平	da he ping	999999
-大黑塔	da hei ta	999999
-大红包	da hong bao	999999
-大后期	da hou qi	999999
-大花轿	da hua jiao	999999
-大黄	da huang	999999
-大婚	da hun	999999
-妲己	da ji	999999
-打击感	da ji gan	999999
-大集结	da ji jie	999999
-打假	da jia	999999
-搭肩	da jian	999999
-打歼灭	da jian mie	999999
-大疆	da jiang	999999
-大饺子	da jiao zi	999999
-大结局	da jie ju	999999
-大金镯子	da jin zhuo zi	999999
-打卡点	da ka dian	999999
-大开门	da kai men	999999
-大狂欢	da kuang huan	999999
-大蜡	da la	999999
-达赖	da lai	999999
-大乐透	da le tou	999999
-大丽花	da li hua	999999
-大理寺	da li si	999999
-大龙	da long	999999
-打龙	da long	999999
-达洛特	da luo te	999999
-大美	da mei	999999
-大魔术	da mo shu	999999
