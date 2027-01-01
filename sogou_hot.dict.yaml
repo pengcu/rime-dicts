@@ -40,6 +40,7 @@ use_preset_vocabulary: true
 阿伦	a lun	999999
 阿罗夏	a luo xia	999999
 阿玛尼	a ma ni	999999
+阿密特	a mi te	999999
 阿米娅	a mi ya	999999
 阿嬷	a mo	999999
 阿莫西林	a mo xi lin	999999
@@ -47,7 +48,6 @@ use_preset_vocabulary: true
 阿帕次	a pa ci	999999
 阿萨拉	a sa la	999999
 阿森纳	a sen na	999999
-阿斯加德	a si jia de	999999
 阿斯卡纶	a si ka lun	999999
 阿司匹林	a si pi lin	999999
 阿特拉斯	a te la si	999999
@@ -75,10 +75,14 @@ use_preset_vocabulary: true
 爱马仕	ai ma shi	999999
 艾米	ai mi	999999
 爱弥斯	ai mi si	999999
+哀莫西什	ai mo xi shen	999999
 艾欧尼亚	ai ou ni ya	999999
 爱泼斯坦	ai po si tan	999999
 爱奇艺	ai qi yi	999999
 爱情公寓	ai qing gong yu	999999
+爱情广场	ai qing guang chang	999999
+埃森科特	ai sen ke te	999999
+艾森科特	ai sen ke te	999999
 艾莎	ai sha	999999
 爱师	ai shi	999999
 爱笑	ai xiao	999999
@@ -99,6 +103,7 @@ use_preset_vocabulary: true
 安姐	an jie	999999
 暗金	an jin	999999
 安乐无忧	an le wu you	999999
+案例分析	an li fen xi	999999
 安理会四常国	an li hui si chang guo	999999
 安娜	an na	999999
 安妮	an ni	999999
@@ -107,7 +112,6 @@ use_preset_vocabulary: true
 暗区突围	an qu tu wei	999999
 安踏	an ta	999999
 安慰奖	an wei jiang	999999
-安雯	an wen	999999
 暗星	an xing	999999
 安宥真	an you zhen	999999
 奥巴马	ao ba ma	999999
@@ -121,7 +125,6 @@ use_preset_vocabulary: true
 奥恩	ao en	999999
 奥拉夫	ao la fu	999999
 奥利	ao li	999999
-澳门回归	ao men hui gui	999999
 敖瑞鹏	ao rui peng	999999
 傲世狂龙	ao shi kuang long	999999
 奥术	ao shu	999999
@@ -146,7 +149,7 @@ use_preset_vocabulary: true
 巴恩	ba en	999999
 巴菲特	ba fei te	999999
 巴哥	ba ge	999999
-八花	ba hua	999999
+芭蕉扇	ba jiao shan	999999
 巴克什	ba ke shen	999999
 巴克十	ba ke shi	999999
 巴黎世家	ba li shi jia	999999
@@ -155,6 +158,8 @@ use_preset_vocabulary: true
 巴萨	ba sa	999999
 芭莎	ba sha	999999
 巴特勒	ba te le	999999
+霸体	ba ti	999999
+霸体位	ba ti wei	999999
 霸王	ba wang	999999
 霸王别姬	ba wang bie ji	999999
 霸王茶姬	ba wang cha ji	999999
@@ -162,18 +167,12 @@ use_preset_vocabulary: true
 巴西	ba xi	999999
 八仙	ba xian	999999
 巴彦浩特	ba yan hao te	999999
-巴彦浩特铁路	ba yan hao te tie lu	999999
 霸业	ba ye	999999
 八音	ba yin	999999
 八音窍	ba yin qiao	999999
 鲅鱼	ba yu	999999
-鲅鱼饺子	ba yu jiao zi	999999
-鲅鱼水饺	ba yu shui jiao	999999
-百傲化学	bai ao hua xue	999999
 百包	bai bao	999999
 败笔	bai bi	999999
-白菜肉	bai cai rou	999999
-白菜猪肉	bai cai zhu rou	999999
 白车	bai che	999999
 白吃	bai chi	999999
 百川	bai chuan	999999
@@ -181,6 +180,7 @@ use_preset_vocabulary: true
 白厄	bai e	999999
 白鹅潭	bai e tan	999999
 白宫	bai gong	999999
+百合花	bai he hua	999999
 白花	bai hua	999999
 百花	bai hua	999999
 百花杀	bai hua sha	999999
@@ -194,13 +194,13 @@ use_preset_vocabulary: true
 白茫茫	bai mang mang	999999
 白面具	bai mian ju	999999
 白拿	bai na	999999
+白牌	bai pai	999999
 拜仁	bai ren	999999
 白鲨	bai sha	999999
 白蛇	bai she	999999
 百胜	bai sheng	999999
 百事	bai shi	999999
 百事可乐	bai shi ke le	999999
-百世书	bai shi shu	999999
 白条	bai tiao	999999
 百万撤离	bai wan che li	999999
 白小白	bai xiao bai	999999
@@ -214,10 +214,8 @@ use_preset_vocabulary: true
 白玉兰	bai yu lan	999999
 柏源	bai yuan	999999
 白圆圆	bai yuan yuan	999999
-白云苍	bai yun cang	999999
 白泽	bai ze	999999
 百战	bai zhan	999999
-败者组	bai zhe zu	999999
 白昼	bai zhou	999999
 白字	bai zi	999999
 坂本龙一	ban ben long yi	999999
@@ -235,26 +233,28 @@ use_preset_vocabulary: true
 板鸭	ban ya	999999
 扮演者	ban yan zhe	999999
 班组长	ban zu zhang	999999
+帮宝适	bang bao shi	999999
 邦布	bang bu	999999
 绑关系	bang guan xi	999999
 榜首	bang shou	999999
 爆爆爆	bao bao bao	999999
 宝贝们	bao bei men	999999
 鲍勃	bao bo	999999
-包出来	bao chu lai	999999
 保单	bao dan	999999
 爆蛋	bao dan	999999
 宝儿姐	bao er jie	999999
-包法	bao fa	999999
 爆发夜	bao fa ye	999999
+报复	bao fu	999999
 爆缸	bao gang	999999
 宝格丽	bao ge li	999999
+包工头	bao gong tou	999999
 宝怪	bao guai	999999
 保级	bao ji	999999
 包机	bao ji	999999
 保价	bao jia	999999
-包饺砸	bao jiao za	999999
+包浆豆腐	bao jiang dou fu	999999
 包饺子	bao jiao zi	999999
+保洁大叔	bao jie da shu	999999
 爆金币	bao jin bi	999999
 宝可梦	bao ke meng	999999
 宝来	bao lai	999999
@@ -272,7 +272,6 @@ use_preset_vocabulary: true
 宝钱	bao qian	999999
 宝强	bao qiang	999999
 保人	bao ren	999999
-包上恩	bao shang en	999999
 保时捷	bao shi jie	999999
 保亭	bao ting	999999
 保卫战	bao wei zhan	999999
@@ -286,7 +285,6 @@ use_preset_vocabulary: true
 北川	bei chuan	999999
 北大	bei da	999999
 被盗	bei dao	999999
-贝蒂斯	bei di si	999999
 北斗	bei dou	999999
 北斗星	bei dou xing	999999
 倍儿	bei er	999999
@@ -296,13 +294,11 @@ use_preset_vocabulary: true
 北方民族大学	bei fang min zu da xue	999999
 北风	bei feng	999999
 北航	bei hang	999999
-北极村	bei ji cun	999999
 北京地铁	bei jing di tie	999999
-北京简游科技	bei jing jian you ke ji	999999
-北京简游科技公司	bei jing jian you ke ji gong si	999999
-北京南站	bei jing nan zhan	999999
 北京人	bei jing ren	999999
 北京时间	bei jing shi jian	999999
+北京卫视	bei jing wei shi	999999
+北京卫视跨年	bei jing wei shi kua nian	999999
 杯具熊	bei ju xiong	999999
 贝利	bei li	999999
 倍率丹	bei lv dan	999999
@@ -310,6 +306,8 @@ use_preset_vocabulary: true
 北面短款羽绒服	bei mian duan kuan yu rong fu	999999
 北面露脐羽绒服	bei mian lu qi yu rong fu	999999
 北面争议款羽绒服	bei mian zheng yi kuan yu rong fu	999999
+北冥	bei ming	999999
+倍耐力	bei nai li	999999
 背屏	bei ping	999999
 北汽	bei qi	999999
 北上	bei shang	999999
@@ -319,25 +317,25 @@ use_preset_vocabulary: true
 杯贴	bei tie	999999
 背头	bei tou	999999
 北约	bei yue	999999
+北斋	bei zhai	999999
 奔驰	ben chi	999999
-本菲卡	ben fei ka	999999
 奔跑吧	ben pao ba	999999
 奔腾	ben teng	999999
 本田	ben tian	999999
 本源	ben yuan	999999
 本质	ben zhi	999999
 笨重	ben zhong	999999
+蹦蹦花	beng beng hua	999999
 蹦床	beng chuang	999999
 崩坏	beng huai	999999
-崩卡	beng ka	999999
 崩铁	beng tie	999999
 毕巴	bi ba	999999
 比比东	bi bi dong	999999
 比比拉布	bi bi la bu	999999
 比尔	bi er	999999
-毕尔巴鄂	bi er ba e	999999
 庇护所	bi hu suo	999999
 壁画	bi hua	999999
+碧乐城	bi le cheng	999999
 哔哩哔哩	bi li bi li	999999
 避难所	bi nan suo	999999
 比萨	bi sa	999999
@@ -346,15 +344,12 @@ use_preset_vocabulary: true
 比特币	bi te bi	999999
 避险	bi xian	999999
 比亚迪	bi ya di	999999
-碧瑶	bi yao	999999
-毕业生王大卫	bi ye sheng wang da wei	999999
 边伯贤	bian bo xian	999999
 边锋	bian feng	999999
 蝙蝠	bian fu	999999
 蝙蝠侠	bian fu xia	999999
 编个丈夫	bian ge zhang fu	999999
 变价	bian jia	999999
-编剧赵冬苓	bian ju zhao dong ling	999999
 扁鹊	bian que	999999
 变体	bian ti	999999
 变天	bian tian	999999
@@ -374,7 +369,6 @@ use_preset_vocabulary: true
 斌哥	bin ge	999999
 宾利	bin li	999999
 病案本	bing an ben	999999
-冰碴子	bing cha zi	999999
 秉灯游	bing deng you	999999
 冰点	bing dian	999999
 冰雕连	bing diao lian	999999
@@ -395,7 +389,6 @@ use_preset_vocabulary: true
 冰箱贴	bing xiang tie	999999
 冰雪大世界	bing xue da shi jie	999999
 冰雪奇缘	bing xue qi yuan	999999
-冰之女皇	bing zhi nv huang	999999
 冰主	bing zhu	999999
 病猪	bing zhu	999999
 波比	bo bi	999999
@@ -406,16 +399,17 @@ use_preset_vocabulary: true
 伯恩利	bo en li	999999
 伯恩茅斯	bo en mao si	999999
 博尔顿	bo er dun	999999
+波尔津吉斯	bo er jin ji si	999999
 博尔特	bo er te	999999
 播放	bo fang	999999
 伯哥	bo ge	999999
 波及	bo ji	999999
 薄肌	bo ji	999999
+波杰	bo jie	999999
 铂金	bo jin	999999
 伯爵	bo jue	999999
 博君一肖	bo jun yi xiao	999999
 博罗	bo luo	999999
-博洛尼亚	bo luo ni ya	999999
 波奇	bo qi	999999
 薄巧	bo qiao	999999
 般若	bo re	999999
@@ -425,21 +419,21 @@ use_preset_vocabulary: true
 波涛	bo tao	999999
 波特	bo te	999999
 波提欧	bo ti ou	999999
-博通	bo tong	999999
 伯牙	bo ya	999999
 伯牙绝弦	bo ya jue xian	999999
+博眼球	bo yan qiu	999999
 波音	bo yin	999999
 博越	bo yue	999999
-不包了	bu bao le	999999
 补测	bu ce	999999
 布袋	bu dai	999999
-不冻耳朵	bu dong er duo	999999
 不凡	bu fan	999999
 不含税	bu han shui	999999
-不会包	bu hui bao	999999
 捕获	bu huo	999999
 捕获明光	bu huo ming guang	999999
 部件	bu jian	999999
+布克	bu ke	999999
+不跨	bu kua	999999
+不跨年了	bu kua nian le	999999
 不快乐	bu kuai le	999999
 布拉加	bu la jia	999999
 布莱顿	bu lai dun	999999
@@ -447,35 +441,34 @@ use_preset_vocabulary: true
 布朗尼	bu lang ni	999999
 布灵	bu ling	999999
 布伦森	bu lun sen	999999
-布伦特	bu lun te	999999
 部落	bu luo	999999
 布洛芬	bu luo fen	999999
 不屈	bu qu	999999
 不烧心	bu shao xin	999999
-补时	bu shi	999999
 补水	bu shui	999999
 布斯克茨	bu si ke ci	999999
+补贴了	bu tie le	999999
 不同步	bu tong bu	999999
+不晚托	bu wan tuo	999999
 不为人知的故事	bu wei ren zhi de gu shi	999999
 不限量	bu xian liang	999999
+不羡鸳鸯只羡仙	bu xian yuan yang zhi xian xian	999999
 不想睡的星期五	bu xiang shui de xing qi wu	999999
 步行	bu xing	999999
 步行者	bu xing zhe	999999
 不朽	bu xiu	999999
 布艺	bu yi	999999
 布衣	bu yi	999999
-不造车	bu zao che	999999
 布展日	bu zhan ri	999999
 补作业	bu zuo ye	999999
 猜猜我是谁	cai cai wo shi shui	999999
-彩窗	cai chuang	999999
 菜刀	cai dao	999999
 彩灯	cai deng	999999
-踩断	cai duan	999999
 财富自由	cai fu zi you	999999
 财哥	cai ge	999999
 彩虹	cai hong	999999
 彩胶	cai jiao	999999
+财来	cai lai	999999
 蔡磊	cai lei	999999
 材料包	cai liao bao	999999
 彩色的明天	cai se de ming tian	999999
@@ -491,17 +484,18 @@ use_preset_vocabulary: true
 财政部	cai zheng bu	999999
 灿哥	can ge	999999
 残虹	can hong	999999
+残缺的完美	can que de wan mei	999999
 蚕丝	can si	999999
-残雪	can xue	999999
 参议院	can yi yuan	999999
 蚕蛹	can yong	999999
-苍白的终结者	cang bai de zhong jie zhe	999999
+残值	can zhi	999999
 沧海琴声	cang hai qin sheng	999999
 沧澜	cang lan	999999
 苍穹	cang qiong	999999
 苍山	cang shan	999999
 沧元图	cang yuan tu	999999
 曹操	cao cao	999999
+草东	cao dong	999999
 草稿箱	cao gao xiang	999999
 草根	cao gen	999999
 草莓熊	cao mei xiong	999999
@@ -512,11 +506,11 @@ use_preset_vocabulary: true
 草台班子	cao tai ban zi	999999
 曹植	cao zhi	999999
 侧身	ce shen	999999
+侧重	ce zhong	999999
 岑溪	cen xi	999999
 曾辉	ceng hui	999999
 曾舜晞	ceng shun xi	999999
 茶百道	cha bai dao	999999
-差不多冬至	cha bu duo dong zhi	999999
 茶馆	cha guan	999999
 茶姬	cha ji	999999
 差距	cha ju	999999
@@ -532,6 +526,7 @@ use_preset_vocabulary: true
 蝉联	chan lian	999999
 长安街	chang an jie	999999
 长城	chang cheng	999999
+长处	chang chu	999999
 长春	chang chun	999999
 场地费	chang di fei	999999
 长电	chang dian	999999
@@ -546,22 +541,20 @@ use_preset_vocabulary: true
 长岭湖	chang ling hu	999999
 长鸣玉	chang ming yu	999999
 长宁	chang ning	999999
+长刃	chang ren	999999
 长沙	chang sha	999999
 常山北明	chang shan bei ming	999999
 长生	chang sheng	999999
-长生美顺天坛	chang sheng mei shun tian tan	999999
 常识	chang shi	999999
 唱跳	chang tiao	999999
 畅通	chang tong	999999
 长相思	chang xiang si	999999
-嫦小娥	chang xiao e	999999
 长鑫存储	chang xin cun chu	999999
 昌邑	chang yi	999999
 长征	chang zheng	999999
 超导	chao dao	999999
 超点	chao dian	999999
 潮光	chao guang	999999
-巢湖工厂	chao hu gong chang	999999
 超级兵	chao ji bing	999999
 超级超级超级	chao ji chao ji chao ji	999999
 超击破	chao ji po	999999
